@@ -60,7 +60,7 @@ The share price (₦319.00) and market cap (₦5.14tn) are as at 18 December 202
 
 ## 👤 Author/Socials
 #### Lawal Azeez
-I'm a finance analyst who likes working out what a company is really worth. I build three-statement models and DCF valuations, research the business behind the numbers, and turn it all into a clear recommendation. I'm studying Accounting at the University of Lagos and working towards the ICAN ACA qualification.
+Accounting Undergraduate & Aspiring Chartered Accountant (ICAN) building knowledge on Financial analysis and Investment Banking.
 
 #### [Github](https://github.com/Azeez1205)
 #### [LinkedIn](https://www.linkedin.com/in/azeez-lawal-8765383b1/)
